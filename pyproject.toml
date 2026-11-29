@@ -1,0 +1,17 @@
+[project]
+name = "air_monitor"
+description = "Monitor de qualidade do ar"
+version = "1.0"
+requires-python = ">= 3.14"
+dependencies = [
+    "PyQt6",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-cov",
+]
+
+[tool.coverage.report]
+show_missing = true
